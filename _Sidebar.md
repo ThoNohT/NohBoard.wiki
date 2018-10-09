@@ -8,5 +8,5 @@
   - [Edit Mode](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#edit-mode-)
     - [Properties and Styl...](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#properties-and-style-windows-)
   - [Keyboard Files](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#keyboard-files-)
-  - [Definitions](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#definitions-)
-  - [Styles](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#styles-)
+    - [Definitions](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#definitions-)
+    - [Styles](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#styles-)
