@@ -90,7 +90,7 @@ Here you can opt if you want to show the outline of the loose/pressed keys by ti
   - **General**  
 The *Color 1* refers to the color of the mouse speed indicator outer circle as well as the color of the direction indicator when the mouse is moving slowly. The *Color 2* refers to the color of the direction indicator when the mouse is moving quickly. The mouse speed is relative to the *Mouse sensitivity* value in the *Settings*. You can also change its width.
 
-#### Elements Properties
+#### Element Properties
 - **Keyboard Key Properties**
   - **Text**/**Shift Text**  
 Text shown on the element when, respectively, the 'Shift' key isn't/is pressed or 'Caps Lock' isn't/is activated.
@@ -127,7 +127,7 @@ The *x* and *y* where the center of the mouse speed indicator will be located.
   - **Radius**  
 The radius of the mouse speed indicator outer circle.
 
-#### Elements Style
+#### Element Style
 - **Loose**/**Pressed**
   - **Overwrite default style**  
 If checked, the *Keyboard Style* settings will be overwritten by the settings in this window for the current element.
