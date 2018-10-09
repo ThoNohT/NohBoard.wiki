@@ -1,4 +1,4 @@
-## Getting Started [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
+## Getting Started [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 NohBoard does not contain an installer, it is provided as a completely portable program. Just unpack the ZIP file somewhere, and run NohBoard.exe. The [.NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653) has to be installed.
 
 By default, no keyboard is loaded. You will see an empty window. All configuration options are accessible via a context menu, which is opened by right-clicking the main window. From here you have several options:
@@ -8,11 +8,11 @@ By default, no keyboard is loaded. You will see an empty window. All configurati
 * If over a key, edit the specific style of this key
 * Edit the currently loaded definition
 
-## Capturing [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
+## Capturing [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 
 As this version of NohBoard uses GDI+ on a windows form, it is best captured by using Window Capture, both in OBS and OBS Studio. In OBS Studio, there is the possibility of adding a color key, to remove the background color. The best suitable background color for this is green. You could use cropping to only capture a part of the window.
 
-## Folder structure [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
+## Folder structure [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 
 When editing keyboards and styles, it is important to know the folder structure NohBoard requires. The folder structure for NohBoard as of **v0.3.0** is described below.
 
@@ -28,13 +28,13 @@ When editing keyboards and styles, it is important to know the folder structure 
 
 Where for every name that is in italics, there can be multiple instances of them in that folder, thus allowing multiple categories, multiple keyboards per categories, and multiple styles per keyboard. The global folder contains styles that are saved as global style, and can be applied to any keyboard definition.
 
-## Editing styles [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
+## Editing styles [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 
 When editing styles, it is important to know where to place images for this style. It is impossible to provide an absolute path, or even subfolders in the filename box. This is done intentionally to be able to maintain all images in a single folder. This folder is the images/ folder right in the category subdirectory. This should be convenient for keyboard creators, if they create a category for themselves, they can place all their images in the images/ folder in their own category and re-use these images among all their keyboards and/or styles. If keyboard or style specific files are required, one could always use a naming pattern like *keyboard*\_*style*\_*image*.png for example.
 
 The usage of the other fields should be pretty straightforward.
 
-## Edit mode [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
+## Edit mode [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 
 Since v1.0.0, NohBoard contains an edit mode. Edit mode can be enabled by right clicking a loaded keyboard, and selecting 'Start Editing'. Similarly, it can be disabled by choosing 'Stop Editing'.
 
@@ -65,7 +65,7 @@ When right clicking an element, or a boundary point or edge of an element, the c
 
 All actions can be undone using `Ctrl` + `Z`, and redone using `Ctrl` + `Shift` + `Z`.
 
-### Properties and Style Windows [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
+### Properties and Style Windows [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 
 - **Keyboard Properties**
   - **Size**  
@@ -141,7 +141,7 @@ Here you can change the font type and color of the loose/pressed keys.
     - **Outline**  
 Here you can opt if you want to show the outline of the loose/pressed keys by ticking the CheckBox. You can also change its color and its width.
 
-## Keyboard Files [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
+## Keyboard Files [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 
 All keyboard files are in the JSON format. NohBoard uses a serialization method that inserts newlines where needed to make the files as humanly readable as possible. This is done in order to encourage users to make their own versions of keyboards. This JSON format may seem a lot more bloated in comparison to the plain-text keyboard files, however it does allow for much greater configurability.
 
@@ -149,7 +149,7 @@ There are two types of keyboard files: Definitions and Styles. Definitions defin
 
 The sections below describe how these files are built-up. I use the shorthand [] to define that something is a list of items, meaning the structure inside of it can be repeated an arbitrary number of times. If multiple types of elements are possible in a list, these are separated by a comma (,). Subtypes are defined the first time they occur, any later time only the name is provided.
 
-## Definitions [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
+## Definitions [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 
 ```
 KeyboardDefinition {
@@ -203,7 +203,7 @@ For the scroll directions, the following codes are used:
 * Right = 2
 * Left = 3
 
-## Styles [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
+## Styles [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 
 ```
 KeyboardStyle {
