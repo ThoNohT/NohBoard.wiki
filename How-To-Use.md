@@ -67,11 +67,11 @@ All actions can be undone using `Ctrl` + `Z`, and redone using `Ctrl` + `Shift` 
 
 ### Properties and Style Windows [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
 
-#### Keyboard Properties
+#### Keyboard Properties [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
 - **Size**  
 On this window, you will be able to change the width and height, in pixels, of the keyboard window. It's more precise than dragging the window borders and corners.
 
-#### Keyboard Style
+#### Keyboard Style [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
 - **Keyboard**
   - **Background**  
 The background of the keyboard can be a solid color (chosen by double clicking the colored square on the left of the *Background Color* text) or an image from images/ folder located in the category subdirectory (besides the name, you also need to provide the image format).
@@ -90,7 +90,7 @@ Here you can opt if you want to show the outline of the loose/pressed keys by ti
   - **General**  
 The *Color 1* refers to the color of the mouse speed indicator outer circle as well as the color of the direction indicator when the mouse is moving slowly. The *Color 2* refers to the color of the direction indicator when the mouse is moving quickly. The mouse speed is relative to the *Mouse sensitivity* value in the *Settings*. You can also change its width.
 
-#### Element Properties
+#### Element Properties [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
 - **Keyboard Key Properties**
   - **Text**/**Shift Text**  
 Text shown on the element when, respectively, the 'Shift' key isn't/is pressed or 'Caps Lock' isn't/is activated.
@@ -127,7 +127,7 @@ The *x* and *y* where the center of the mouse speed indicator will be located.
   - **Radius**  
 The radius of the mouse speed indicator outer circle.
 
-#### Element Style
+#### Element Style [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
 - **Loose**/**Pressed**
   - **Overwrite default style**  
 If checked, the *Keyboard Style* settings will be overwritten by the settings in this window for the current element.
