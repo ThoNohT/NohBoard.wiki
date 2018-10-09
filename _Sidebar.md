@@ -1,5 +1,5 @@
 - [Home](https://github.com/ThoNohT/NohBoard/wiki/)
-  - [What is NohBoard](https://github.com/ThoNohT/NohBoard/wiki#what-is-nohboard)
+  - [What is NohB...](https://github.com/ThoNohT/NohBoard/wiki#what-is-nohboard)
     - [Rewrite of NohBoard](https://github.com/ThoNohT/NohBoard/wiki#rewrite-of-nohboard)
 - [How To Use](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
   - [Getting Started](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started)
