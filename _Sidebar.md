@@ -4,7 +4,7 @@
 - [How To Use](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
   - [Getting Started](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
   - [Folder Structure](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#folder-structure-)
-  - [Editing-Styles](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#editing-styles-)
+  - [Editing Styles](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#editing-styles-)
   - [Edit Mode](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#edit-mode-)
     - [Properties and Styl...](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#properties-and-style-windows-)
   - [Keyboard Files](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#keyboard-files-)
