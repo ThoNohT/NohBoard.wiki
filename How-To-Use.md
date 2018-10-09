@@ -34,7 +34,7 @@ When editing styles, it is important to know where to place images for this styl
 
 The usage of the other fields should be pretty straightforward.
 
-## Edit mode
+## Edit mode [a](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
 
 Since v1.0.0, NohBoard contains an edit mode. Edit mode can be enabled by right clicking a loaded keyboard, and selecting 'Start Editing'. Similarly, it can be disabled by choosing 'Stop Editing'.
 
