@@ -7,7 +7,7 @@
   - [Editing Styles](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#editing-styles-)
   - [Edit Mode](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#edit-mode-)
     - [Properties and Styl...](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#properties-and-style-windows-)
-      - [Keyboard Prop...](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#keyboard-properties-)
+      - [Keyboard Pro...](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#keyboard-properties-)
       - [Keyboard Style](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#keyboard-style-)
       - [Element Prop...](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#element-properties-)
       - [Element Style](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#element-style-)
