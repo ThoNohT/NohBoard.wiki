@@ -149,7 +149,7 @@ There are two types of keyboard files: Definitions and Styles. Definitions defin
 
 The sections below describe how these files are built-up. I use the shorthand [] to define that something is a list of items, meaning the structure inside of it can be repeated an arbitrary number of times. If multiple types of elements are possible in a list, these are separated by a comma (,). Subtypes are defined the first time they occur, any later time only the name is provided.
 
-## Definitions [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
+### Definitions [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
 
 ```
 KeyboardDefinition {
@@ -203,7 +203,7 @@ For the scroll directions, the following codes are used:
 * Right = 2
 * Left = 3
 
-## Styles [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
+### Styles [![](https://i.imgur.com/bK24xA9.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
 
 ```
 KeyboardStyle {
