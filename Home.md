@@ -1,4 +1,4 @@
-![test](https://i.imgur.com/pYklklK.png)
+![](https://i.imgur.com/pYklklK.png)
 ***
 ## What is NohBoard? [![](https://i.imgur.com/LVOb4mt.png)](https://github.com/ThoNohT/NohBoard/wiki#what-is-nohboard-)
 NohBoard is a keyboard visualization program. I know certain applications already exist that do just this, display your keyboard on-screen. And even more probably. However, so far I have found none that were both free and easy to use. That's where this program came in, I made it to be free and easy to use, without any fancy graphics, and easily capturable (possibly with chroma key). Furthermore, it's very customizable.
