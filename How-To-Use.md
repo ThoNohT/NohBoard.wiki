@@ -81,7 +81,9 @@ The background of the keyboard can be a solid color (chosen by double clicking t
 The background of the loose/pressed keys can be a solid color or an image from images/ folder located in the category subdirectory.
 
   - **Text**  
-Here you can change the font type and color of the loose/pressed keys.
+Here you can change the font type and color of the loose/pressed keys. If you're using a custom font and you plan to share your definition and styles, you can provide the download link for the custom font. You don't need to include the link for every element you use the custom font, just add it once. You can also have multiple fonts in a style, just add each link once.
+
+    Note: You must provide a download link for custom fonts if you want your definition and styles to be added to NohBoard official releases.
 
   - **Outline**  
 Here you can opt if you want to show the outline of the loose/pressed keys by ticking the CheckBox. You can also change its color and its width.
@@ -136,7 +138,9 @@ If checked, the *Keyboard Style* settings will be overwritten by the settings in
 The background of the loose/pressed keys can be a solid color or an image from images/ folder located in the category subdirectory.
 
   - **Text**  
-Here you can change the font type and color of the loose/pressed keys.
+Here you can change the font type and color of the loose/pressed keys. If you're using a custom font and you plan to share your definition and styles, you can provide the download link for the custom font. You don't need to include the link for every element you use the custom font, just add it once. You can also have multiple fonts in a style, just add each link once.
+
+    Note: You must provide a download link for custom fonts if you want your definition and styles to be added to NohBoard official releases.
 
   - **Outline**  
 Here you can opt if you want to show the outline of the loose/pressed keys by ticking the CheckBox. You can also change its color and its width.
