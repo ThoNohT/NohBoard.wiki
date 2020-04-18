@@ -194,6 +194,12 @@ KeyboardDefinition {
 
 Note that only the ``KeyboardKeyDefinition`` allows for multiple key-codes, however for convenience in the implementation, they are all serialized as having a list there. The keyboard key-codes are the ones that belong to the keys, they can be found online. There is one exception: The second Enter button is defined by key-code 1025 because it normally has the same key-code as the regular enter button; 13.
 
+There are three extra keyboard key codes:
+
+* Current status of Caps Lock = 1026
+* Current status of Num Lock = 1027
+* Current status of Scroll Lock = 1028
+
 For mouse key-codes, I use the following list:
 * Left button = 0
 * Right button = 1
