@@ -2,6 +2,7 @@
   - [What is NohBoard](https://github.com/ThoNohT/NohBoard/wiki#what-is-nohboard-)
     - [Rewrite of NohBoa...](https://github.com/ThoNohT/NohBoard/wiki#rewrite-of-nohboard-)
 - [How To Use](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use)
+  - [Installation](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#installation-)
   - [Getting Started](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
   - [Folder Structure](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#folder-structure-)
   - [Editing Styles](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#editing-styles-)
