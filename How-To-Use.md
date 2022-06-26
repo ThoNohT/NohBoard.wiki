@@ -1,5 +1,14 @@
+## Installation
+NohBoard does not contain an installer; it is provided as a completely portable program. Just unpack the ZIP file somewhere, and run NohBoard.exe. [.NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653) has to be installed.
+
+### Package Managers
+If you prefer to use a package manager, NohBoard is available on [Scoop](https://scoop.sh/#/apps?q=nohboard&s=0&d=1&o=true):
+```
+scoop bucket add extras
+scoop install nohboard
+```
+
 ## Getting Started [![](https://i.imgur.com/LVOb4mt.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#getting-started-)
-NohBoard does not contain an installer, it is provided as a completely portable program. Just unpack the ZIP file somewhere, and run NohBoard.exe. The [.NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653) has to be installed.
 
 By default, no keyboard is loaded. You will see an empty window. All configuration options are accessible via a context menu, which is opened by right-clicking the main window. From here you have several options:
 * Open the general application settings
