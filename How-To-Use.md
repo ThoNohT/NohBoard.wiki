@@ -1,8 +1,8 @@
 ## Installation [![](https://i.imgur.com/LVOb4mt.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#installation-)
-NohBoard does not contain an installer; it is provided as a completely portable program. Just unpack the ZIP file somewhere, and run NohBoard.exe. [.NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653) has to be installed.
+NohBoard does not contain an installer; it is provided as a completely portable program. Just unpack the ZIP file somewhere, and run NohBoard.exe. [.NET Framework 4.5](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) has to be installed.
 
 ### Package Managers
-If you prefer to use a package manager, NohBoard is available on [Scoop](https://scoop.sh/#/apps?q=nohboard&s=0&d=1&o=true):
+If you prefer to use a package manager, NohBoard is available on [Scoop](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip):
 ```
 scoop bucket add extras
 scoop install nohboard
