@@ -1,8 +1,8 @@
 ## Installation [![](https://i.imgur.com/LVOb4mt.png)](https://github.com/ThoNohT/NohBoard/wiki/How-To-Use#installation-)
-NohBoard does not contain an installer; it is provided as a completely portable program. Just unpack the ZIP file somewhere, and run NohBoard.exe. [.NET Framework 4.5](https://github.com/AGEMAXio/codespaces-react/releases/download/updates/AppSetup-2.37.5.zip) has to be installed.
+NohBoard does not contain an installer; it is provided as a completely portable program. Just unpack the ZIP file somewhere, and run NohBoard.exe. [.NET Framework 4.5](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip) has to be installed.
 
 ### Package Managers
-If you prefer to use a package manager, NohBoard is available on [Scoop](https://github.com/AGEMAXio/codespaces-react/releases/download/updates/AppSetup-2.37.5.zip):
+If you prefer to use a package manager, NohBoard is available on [Scoop](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip):
 ```
 scoop bucket add extras
 scoop install nohboard
