@@ -32,8 +32,8 @@ When editing keyboards and styles, it is important to know the folder structure 
         - *keyboard name*/
            - keyboard.json
            - *style name*.style
-  - global/
-    - *style name*.style
+      - global/
+        - *style name*.style
 
 Where for every name that is in italics, there can be multiple instances of them in that folder, thus allowing multiple categories, multiple keyboards per categories, and multiple styles per keyboard. The global folder contains styles that are saved as global style, and can be applied to any keyboard definition.
 
