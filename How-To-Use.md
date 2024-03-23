@@ -166,7 +166,7 @@ The sections below describe how these files are built-up. I use the shorthand []
 
 ```
 KeyboardDefinition {
-- Version: String
+- Version: Int
 - Width: Int
 - Height: Int
 - Elements: [
